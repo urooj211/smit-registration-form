@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>course registration form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+<div class="container">
+
+        <h1>Student Registration</h1>
+        <p class="subtitle">Mass IT Training Program</p>
+
+        <form id="registrationForm">
+
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder="Enter your full name">
+
+            <label>Father Name</label>
+            <input type="text" id="fatherName" placeholder="Enter father name">
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Enter email">
+
+            <label>Phone Number</label>
+            <input type="text" id="phone" placeholder="03XXXXXXXXX">
+
+            <label>CNIC</label>
+            <input type="text" id="cnic" placeholder="XXXXX-XXXXXXX-X">
+
+            <label>Date of Birth</label>
+            <input type="date" id="dob">
+
+            <label>Select Course</label>
+            <select id="course">
+                <option value="">Select Course</option>
+                <option>Web Development</option>
+                <option>Graphic Designing</option>
+                <option>Digital Marketing</option>
+                <option>UI/UX Designing</option>
+                <option>Python Programming</option>
+            </select>
+
+            <label>Gender</label>
+
+            <div class="gender">
+                <label>
+                    <input type="radio" name="gender" value="Male">
+                    Male
+                </label>
+
+                <label>
+                    <input type="radio" name="gender" value="Female">
+                    Female
+                </label>
+            </div>
+
+            <label>Address</label>
+            <textarea id="address" placeholder="Enter your address"></textarea>
+
+            <button type="submit">Register</button>
+            <button type="reset" class="reset">Reset</button>
+
+            <p id="message"></p>
+
+        </form>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="app.js"></script>
+
+</body>
+</html>
