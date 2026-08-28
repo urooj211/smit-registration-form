@@ -8,67 +8,304 @@
 </head>
 <body>
     
+<div class="form-container">
+  <div class="logo-logo">
+<img class="logo" src="logo.jpeg" alt="">
+</div>
+  <h1>Registration Form</h1>
+  <p class="subtitle">
+    Start your journey towards excellence. Fill out the form to apply for our courses
+  </p>
 
-<div class="container">
+  <form id="regForm">
 
-        <h1>Student Registration</h1>
-        <p class="subtitle">Mass IT Training Program</p>
+    <!-- Location & Course Details -->
+    <div class="section">
+      <h2>Location & Course Details</h2>
 
-        <form id="registrationForm">
+      <div class="grid">
 
-            <label>Full Name</label>
-            <input type="text" id="name" placeholder="Enter your full name">
+        <div class="field">
+          <label>Select Country *</label>
+          <select id="country" required>
+            <option value="">Select country</option>
+            <option value="Pakistan">Pakistan</option>
+            <option value="UAE">UAE</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
 
-            <label>Father Name</label>
-            <input type="text" id="fatherName" placeholder="Enter father name">
+        <div class="field">
+          <label>Class Preference *</label>
+          <select required>
+            <option value="">Select class preference</option>
+            <option>Physical</option>
+            <option>Online</option>
+          </select>
+        </div>
 
-            <label>Email</label>
-            <input type="email" id="email" placeholder="Enter email">
+        <div class="field">
+          <label>Select Gender *</label>
+          <select required>
+            <option value="">Select gender</option>
+            <option>Male</option>
+            <option>Female</option>
+          </select>
+        </div>
 
-            <label>Phone Number</label>
-            <input type="text" id="phone" placeholder="03XXXXXXXXX">
+        <div class="field">
+          <label>Select City *</label>
+          <select id="city" required>
+            <option value="">Select country first</option>
+          </select>
+        </div>
 
-            <label>CNIC</label>
-            <input type="text" id="cnic" placeholder="XXXXX-XXXXXXX-X">
+        <div class="field">
+          <label>Select Course *</label>
+          <select id="course" required>
+            <option value="">Select city first</option>
+          </select>
+        </div>
 
-            <label>Date of Birth</label>
-            <input type="date" id="dob">
+        <div class="field">
+          <label>Select Campus</label>
+          <select id="campus">
+            <option value="">Select course first</option>
+          </select>
+        </div>
 
-            <label>Select Course</label>
-            <select id="course">
-                <option value="">Select Course</option>
-                <option>Web Development</option>
-                <option>Graphic Designing</option>
-                <option>Digital Marketing</option>
-                <option>UI/UX Designing</option>
-                <option>Python Programming</option>
-            </select>
-
-            <label>Gender</label>
-
-            <div class="gender">
-                <label>
-                    <input type="radio" name="gender" value="Male">
-                    Male
-                </label>
-
-                <label>
-                    <input type="radio" name="gender" value="Female">
-                    Female
-                </label>
-            </div>
-
-            <label>Address</label>
-            <textarea id="address" placeholder="Enter your address"></textarea>
-
-            <button type="submit">Register</button>
-            <button type="reset" class="reset">Reset</button>
-
-            <p id="message"></p>
-
-        </form>
-
+      </div>
     </div>
+
+
+    <!-- Personal Information -->
+    <div class="section">
+      <h2>Personal Information</h2>
+
+      <div class="grid">
+
+        <div class="field">
+          <label>Full Name *</label>
+          <input type="text" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="field">
+          <label>Father Name *</label>
+          <input type="text" placeholder="Enter father's name" required>
+        </div>
+
+        <div class="field">
+          <label>Date of Birth *</label>
+          <input type="date" required>
+        </div>
+
+        <div class="field">
+          <label>Email *</label>
+          <input type="email" placeholder="your.email@example.com" required>
+        </div>
+
+        <div class="field">
+          <label>Phone *</label>
+          <input type="tel" placeholder="Enter phone number" required>
+        </div>
+
+        <div class="field">
+          <label>Father's Phone *</label>
+          <input type="tel" placeholder="Enter phone number" required>
+        </div>
+
+        <div class="field">
+          <label>ID Number *</label>
+          <input type="text" placeholder="Enter ID number" required>
+        </div>
+
+        <div class="field">
+          <label>Father's ID Number *</label>
+          <input type="text" placeholder="Enter ID number" required>
+        </div>
+
+        <div class="field full">
+          <label>Address *</label>
+          <textarea id="address" maxlength="220"
+            placeholder="Enter your complete address" required></textarea>
+          <small><span id="count">0</span>/220 characters</small>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- Education -->
+    <div class="section">
+      <h2>Education & Technical Details</h2>
+
+      <div class="grid">
+
+        <div class="field">
+          <label>Computer Proficiency *</label>
+          <select required>
+            <option value="">Select your computer proficiency</option>
+            <option>Beginner</option>
+            <option>Intermediate</option>
+            <option>Advanced</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Last Qualification *</label>
+          <select required>
+            <option value="">Last qualification</option>
+            <option>Matric</option>
+            <option>Intermediate</option>
+            <option>Graduation</option>
+            <option>Masters</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Where did you hear about us? *</label>
+          <select required>
+            <option value="">Select option</option>
+            <option>Facebook</option>
+            <option>Instagram</option>
+            <option>YouTube</option>
+            <option>Google</option>
+            <option>Friend / Family</option>
+            <option>Other</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Do you have a Laptop? *</label>
+
+          <div class="radio-group">
+            <label>
+              <input type="radio" name="laptop" value="Yes" required>
+              Yes
+            </label>
+
+            <label>
+              <input type="radio" name="laptop" value="No">
+              No
+            </label>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- Upload Picture -->
+    <div class="section">
+      <h2>Upload Picture</h2>
+
+      <div class="upload-box">
+        <label for="picture" class="upload-label">
+          + Upload Picture
+        </label>
+
+        <input type="file" id="picture"
+               accept=".jpg,.jpeg,.png" required>
+
+        <div class="upload-info">
+          <p>• With white or blue background</p>
+          <p>• File size must be less than 1MB</p>
+          <p>• File type: jpg, jpeg, png</p>
+          <p>• Upload your recent passport size picture</p>
+          <p>• Your Face should be clearly visible without any Glasses</p>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- Terms -->
+    <div class="section">
+      <h2>Terms and Conditions</h2>
+
+      <div class="terms">
+
+        <label>
+          <input type="checkbox" required>
+          I hereby solemnly declare that all information provided in this
+          application is true and accurate to the best of my knowledge.
+          Furthermore, I agree to abide by all current and future rules,
+          regulations, and policies established by SMIT.
+        </label>
+
+        <label>
+          <input type="checkbox" required>
+          I accept the responsibility to maintain good conduct throughout
+          the program and commit to focusing solely on learning.
+        </label>
+
+        <label>
+          <input type="checkbox" required>
+          Upon completion of the course, I agree to successfully complete
+          any project assigned by SMIT as part of the program requirements.
+        </label>
+
+        <label>
+          <input type="checkbox" required>
+          Female students are required to wear an abaya or hijab while
+          attending classes.
+        </label>
+
+      </div>
+    </div>
+
+
+    <div class="notice">
+      <strong>Important Notice:</strong>
+      <p>
+        Please ensure all information provided is accurate.
+        Incomplete or false information may result in rejection
+        of your application.
+      </p>
+    </div>
+
+
+    <button type="submit" class="submit-btn">
+      Submit Registration
+    </button>
+
+  </form>
+
+</div>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h2>Saylani Mass IT Training</h2>
+      <p>
+        Empowering students with quality IT education and
+        professional skills for a better future.
+      </p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <a href="#">Home</a>
+      <a href="#">Courses</a>
+      <a href="#">Registration</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <div class="footer-box">
+      <h3>Contact Us</h3>
+      <p>📍 Karachi, Pakistan</p>
+      <p>📞 +92 21 111 729 526</p>
+      <p>✉️ info@saylaniwelfare.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>
+      © <span id="year"></span> Saylani Mass IT Training. All Rights Reserved.
+    </p>
+  </div>
+</footer>
 
 
 
@@ -83,6 +320,7 @@
 
 
 <script src="app.js"></script>
+
 
 </body>
 </html>
